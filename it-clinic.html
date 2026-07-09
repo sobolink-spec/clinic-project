@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>[Название компании] — IT Staffing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-left">
+    <div class="logo-box">IT</div>
+    <div><div class="logo-name">[Название]</div><div class="logo-tag">IT Staffing Company</div></div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#about">О нас</a></li>
+    <li><a href="#services">Услуги</a></li>
+    <li><a href="#tech">Технологии</a></li>
+    <li><a href="#cases">Кейсы</a></li>
+    <li><a href="#team">Команда</a></li>
+    <li><a href="#clinic">Клиника</a></li>
+    <li><a href="#contact">Контакты</a></li>
+  </ul>
+  <div class="nav-right">
+    
+    <a href="#contact" class="btn-fill">Связаться</a>
+    <div class="burger" id="burger"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+<div class="mobile-nav" id="mobileNav">
+  <a href="#about">О нас</a><a href="#services">Услуги</a><a href="#tech">Технологии</a>
+  <a href="#cases">Кейсы</a><a href="#team">Команда</a><a href="#clinic">Клиника</a>
+  <a href="#contact">Контакты</a><a href="#contact" class="m-cta">Связаться</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-top-line"></div>
+  <div class="hero-circle1"></div>
+  <div class="hero-circle2"></div>
+  <div class="hero-inner">
+    <div>
+      <h1>Код, который<br><em>меняет</em> жизни<br>к <strong>лучшему</strong></h1>
+      <p class="hero-desc">Ведущая IT-компания, поддерживающая развитие клиники [Название]. Ваш бизнес получает лучших специалистов — люди получают помощь.</p>
+      <div class="hero-btns">
+        <a href="#services" class="btn-primary">Наши услуги</a>
+        <a href="#mission" class="btn-outline">Узнать о миссии</a>
+      </div>
+      <div class="hero-stats">
+        <div><div class="hs-num"><span>[N]+</span></div><div class="hs-lbl">Специалистов в команде</div></div>
+        <div><div class="hs-num"><span>[N]+</span></div><div class="hs-lbl">Проектов завершено</div></div>
+        <div><div class="hs-num"><span>[N]+</span></div><div class="hs-lbl">Людей получили помощь</div></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-img-grid">
+        <div class="hero-img-cell"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg><span>Фото офиса</span></div>
+        <div class="hero-img-cell"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg><span>Фото команды</span></div>
+        <div class="hero-img-cell"><svg viewBox="0 0 24 24"><path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 1 1 7.072 0l-.548.547A3.374 3.374 0 0 0 14 18.469V19a2 2 0 1 1-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg><span>Рабочий процесс</span></div>
+        <div class="hero-img-cell"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span>Фото клиники</span></div>
+      </div>
+      <div class="hero-float">
+        <div class="hf-icon"><svg viewBox="0 0 24 24"><path d="M12 21.593c-5.63-5.539-11-10.297-11-14.402 0-3.791 3.068-5.191 5.281-5.191 1.312 0 4.151.501 5.719 4.457 1.59-3.968 4.464-4.447 5.726-4.447 2.54 0 5.274 1.621 5.274 5.181 0 4.069-5.136 8.625-11 14.402z"/></svg></div>
+        <div><div class="hf-num">[N]+</div><div class="hf-lbl">Пациентов получили помощь</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLIENTS -->
+<div class="clients">
+  <div class="clients-lbl">Нам доверяют</div>
+  <div class="clients-row">
+    <div class="client-card">
+      <!-- Вставь: <img src="logo1.png" alt="Partner 1"> -->
+      <div class="client-card-ph">
+        <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+        <span>Логотип партнёра</span>
+      </div>
+    </div>
+    <div class="client-card">
+      <!-- Вставь: <img src="logo2.png" alt="Partner 2"> -->
+      <div class="client-card-ph">
+        <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+        <span>Логотип партнёра</span>
+      </div>
+    </div>
+    <div class="client-card">
+      <!-- Вставь: <img src="logo3.png" alt="Partner 3"> -->
+      <div class="client-card-ph">
+        <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+        <span>Логотип партнёра</span>
+      </div>
+    </div>
+    <div class="client-card">
+      <!-- Вставь: <img src="logo4.png" alt="Partner 4"> -->
+      <div class="client-card-ph">
+        <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+        <span>Логотип партнёра</span>
+      </div>
+    </div>
+    <div class="client-card">
+      <!-- Вставь: <img src="logo5.png" alt="Partner 5"> -->
+      <div class="client-card-ph">
+        <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+        <span>Логотип партнёра</span>
+      </div>
+    </div>
+    <div class="client-card">
+      <!-- Вставь: <img src="logo6.png" alt="Partner 6"> -->
+      <div class="client-card-ph">
+        <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
+        <span>Логотип партнёра</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- О НАС -->
+<section class="section" id="about">
+  <div class="two-col">
+    <div class="about-img-wrap">
+      <div class="a-img a-main"><svg viewBox="0 0 24 24" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg><span>Фото команды / офиса</span></div>
+      <div class="a-img a-sec"><svg viewBox="0 0 24 24" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg><span>Фото команды</span></div>
+    </div>
+    <div>
+      <div class="sec-eyebrow"><div class="ew-dot"></div><div class="ew-text">О нас</div></div>
+      <h2 class="sec-title">О НАС</h2>
+      <div class="redline">
+        <p class="about-p">[Описание компании — специализация на подборе IT-специалистов.]</p>
+        <p class="about-p">[Опыт команды, работа на локальном и глобальном рынке.]</p>
+        <p class="about-p">[Персонализированный подход к каждому клиенту.]</p>
+      </div>
+      <div class="steps">
+        <div class="step"><div class="step-n">1</div><div><div class="step-t">Анализ потребностей</div><div class="step-d">Изучаем задачи бизнеса и подбираем оптимальный состав команды.</div></div></div>
+        <div class="step"><div class="step-n">2</div><div><div class="step-t">Подбор специалистов</div><div class="step-d">Многоступенчатый отбор: техническое интервью и soft skills.</div></div></div>
+        <div class="step"><div class="step-n">3</div><div><div class="step-t">Запуск и сопровождение</div><div class="step-d">Интегрируем команду в процессы, поддержка на всём протяжении.</div></div></div>
+        <div class="step"><div class="step-n">4</div><div><div class="step-t">Результат</div><div class="step-d">Оцениваем эффективность и корректируем состав команды.</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- МЕТОДОЛОГИЯ -->
+<section class="section method-section-bg">
+  <div class="centered">
+    <div class="sec-eyebrow" style="justify-content:center;"><div class="ew-dot" style="background:#a78bfa;"></div><div class="ew-text" style="color:#a78bfa;">Методология</div></div>
+    <h2 class="sec-title" style="color:#fff;">Наш подход к сотрудничеству</h2>
+    <p class="sec-desc" style="color:rgba(255,255,255,0.5); margin:0 auto;">[Описание подхода — от первого контакта до результата.]</p>
+  </div>
+  <div class="method-grid">
+    <div class="method-step">
+      <div class="method-step-header">
+        <div class="method-dot"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></div>
+        <div class="method-num">01</div>
+      </div>
+      <div class="method-footer">
+        <div class="method-title">Анализ задачи</div>
+        <div class="method-desc">[Изучаем потребности бизнеса, определяем требования к специалистам и срокам.]</div>
+      </div>
+    </div>
+    <div class="method-step">
+      <div class="method-step-header">
+        <div class="method-dot"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div>
+        <div class="method-num">02</div>
+      </div>
+      <div class="method-footer">
+        <div class="method-title">Подбор команды</div>
+        <div class="method-desc">[Техническое интервью, проверка hard и soft skills каждого кандидата.]</div>
+      </div>
+    </div>
+    <div class="method-step">
+      <div class="method-step-header">
+        <div class="method-dot"><svg viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div>
+        <div class="method-num">03</div>
+      </div>
+      <div class="method-footer">
+        <div class="method-title">Запуск проекта</div>
+        <div class="method-desc">[Интеграция специалистов в процессы, настройка коммуникации и инструментов.]</div>
+      </div>
+    </div>
+    <div class="method-step">
+      <div class="method-step-header">
+        <div class="method-dot"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+        <div class="method-num">04</div>
+      </div>
+      <div class="method-footer">
+        <div class="method-title">Контроль качества</div>
+        <div class="method-desc">[Регулярная оценка эффективности, сбор обратной связи и корректировки.]</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- УСЛУГИ -->
+<section class="section" id="services">
+  <div class="centered">
+    <div class="sec-eyebrow"><div class="ew-dot"></div><div class="ew-text">Услуги</div></div>
+    <h2 class="sec-title">Что мы предлагаем</h2>
+    <p class="sec-desc">[Краткое описание спектра услуг компании.]</p>
+  </div>
+  <div class="svc-grid">
+    <div class="svc-card"><div class="svc-card-accent" style="background:linear-gradient(90deg,var(--blue),var(--blue-light))"></div><div class="svc-icon b"><svg viewBox="0 0 24 24" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg></div><h3>Аутстаффинг</h3><p>[Предоставление разработчиков, дизайнеров, аналитиков в команду клиента на любой срок.]</p></div>
+    <div class="svc-card"><div class="svc-card-accent" style="background:linear-gradient(90deg,var(--red),var(--red-light))"></div><div class="svc-icon r"><svg viewBox="0 0 24 24" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg></div><h3>Аутсорсинг проектов</h3><p>[Разработка под ключ — полный цикл от аналитики и дизайна до релиза и поддержки.]</p></div>
+    <div class="svc-card"><div class="svc-card-accent" style="background:linear-gradient(90deg,var(--purple),#a78bfa)"></div><div class="svc-icon p"><svg viewBox="0 0 24 24" stroke-width="1.5"><path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 1 1 7.072 0l-.548.547A3.374 3.374 0 0 0 14 18.469V19a2 2 0 1 1-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg></div><h3>Техническое консультирование</h3><p>[Архитектурный аудит, код-ревью, выбор технологического стека и оценка рисков.]</p></div>
+    <div class="svc-card"><div class="svc-card-accent" style="background:linear-gradient(90deg,var(--blue),var(--blue-light))"></div><div class="svc-icon b"><svg viewBox="0 0 24 24" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><h3>Поддержка и сопровождение</h3><p>[Техническая поддержка продуктов, мониторинг производительности, обновления.]</p></div>
+    <div class="svc-card"><div class="svc-card-accent" style="background:linear-gradient(90deg,var(--orange),#fb923c)"></div><div class="svc-icon o"><svg viewBox="0 0 24 24" stroke-width="1.5"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></div><h3>Мобильная разработка</h3><p>[Приложения под iOS и Android, кроссплатформенные решения на React Native и Flutter.]</p></div>
+    <div class="svc-card"><div class="svc-card-accent" style="background:linear-gradient(90deg,var(--green),#34d399)"></div><div class="svc-icon g"><svg viewBox="0 0 24 24" stroke-width="1.5"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div><h3>Облачные решения</h3><p>[DevOps, облачная инфраструктура, CI/CD пайплайны, микросервисная архитектура.]</p></div>
+  </div>
+</section>
+
+<!-- ТЕХНОЛОГИИ -->
+<section class="section alt" id="tech">
+  <div class="centered">
+    <div class="sec-eyebrow"><div class="ew-dot purple"></div><div class="ew-text purple">Технологии</div></div>
+    <h2 class="sec-title">Мы работаем со всеми современными стеками</h2>
+    <p class="sec-desc">[Технологии и инструменты которые мы используем в разработке проектов любой сложности.]</p>
+  </div>
+
+  <!-- Мозаика со статистикой — верхний ряд -->
+  <div class="tech-mosaic">
+    <!-- Цветные статистические карточки -->
+    <div class="tech-stat-card blue-card">
+      <div class="tech-stat-big">[N]+</div>
+      <div class="tech-stat-label">Специалистов в команде</div>
+    </div>
+    <div class="tech-stat-card pink-card">
+      <div class="tech-stat-big">[N]+</div>
+      <div class="tech-stat-label">Проектов</div>
+    </div>
+    <div class="tech-stat-card green-card">
+      <div class="tech-stat-big">[N]+</div>
+      <div class="tech-stat-label">Лет опыта</div>
+    </div>
+    <div class="tech-stat-card purple-card">
+      <div class="tech-stat-big">[N]+</div>
+      <div class="tech-stat-label">Технологий в стеке</div>
+    </div>
+
+    <!-- Фото-плейсхолдеры -->
+    <div class="tech-img-card span2">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+      <span>Фото команды</span>
+    </div>
+    <div class="tech-img-card span2">
+      <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/></svg>
+      <span>Фото офиса</span>
+    </div>
+    <div class="tech-img-card span2">
+      <svg viewBox="0 0 24 24"><path d="M9.663 17h4.673M12 3v1m6.364 1.636-.707.707M21 12h-1M4 12H3m3.343-5.657-.707-.707m2.828 9.9a5 5 0 1 1 7.072 0l-.548.547A3.374 3.374 0 0 0 14 18.469V19a2 2 0 1 1-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
+      <span>Рабочий процесс</span>
+    </div>
+  </div>
+
+  <!-- Теги технологий, нижний ряд -->
+  <div class="tech-row-tags">
+    <div class="tech-tag-card tc-vue">
+      <div class="tech-tag-icon">Vue</div>
+      <span class="tech-tag-name">Vue.js</span>
+      <span class="tech-tag-sub">Frontend</span>
+    </div>
+    <div class="tech-tag-card tc-nuxt">
+      <div class="tech-tag-icon">Nuxt</div>
+      <span class="tech-tag-name">Nuxt.js</span>
+      <span class="tech-tag-sub">Frontend</span>
+    </div>
+    <div class="tech-tag-card tc-tw">
+      <div class="tech-tag-icon">TW</div>
+      <span class="tech-tag-name">Tailwind</span>
+      <span class="tech-tag-sub">CSS</span>
+    </div>
+    <div class="tech-tag-card tc-ts">
+      <div class="tech-tag-icon">TS</div>
+      <span class="tech-tag-name">TypeScript</span>
+      <span class="tech-tag-sub">Language</span>
+    </div>
+    <div class="tech-tag-card tc-strapi">
+      <div class="tech-tag-icon">CMS</div>
+      <span class="tech-tag-name">Strapi</span>
+      <span class="tech-tag-sub">CMS</span>
+    </div>
+    <div class="tech-tag-card tc-node">
+      <div class="tech-tag-icon">Node</div>
+      <span class="tech-tag-name">Node.js</span>
+      <span class="tech-tag-sub">Backend</span>
+    </div>
+  </div>
+</section>
+
+<!-- ПРИМЕРЫ РАБОТ -->
+<section class="section" id="cases">
+  <div class="centered">
+    <div class="sec-eyebrow"><div class="ew-dot"></div><div class="ew-text">Портфолио</div></div>
+    <h2 class="sec-title">Примеры работ</h2>
+    <p class="sec-desc">[Реализованные проекты — результаты и кейсы наших клиентов.]</p>
+  </div>
+  <div class="cases-grid">
+
+    <div class="case-card purple-card">
+      <div class="case-title">Сайт для компании по уборке</div>
+      <div class="case-desc">[Разработка корпоративного сайта с онлайн-записью, каталогом услуг и личным кабинетом клиента.]</div>
+      <div class="case-img-wrap">
+        <div class="case-img-shadow"></div>
+        <div class="case-mockup-wrap">
+          <div class="case-mockup-bar"><div class="cm-dot r"></div><div class="cm-dot y"></div><div class="cm-dot g"></div></div>
+          <div class="case-mockup-body">
+            <div class="cmb-header"></div>
+            <div class="cmb-row w80"></div>
+            <div class="cmb-row w60"></div>
+            <div class="cmb-grid">
+              <div class="cmb-block"></div>
+              <div class="cmb-block"></div>
+              <div class="cmb-block"></div>
+              <div class="cmb-block"></div>
+            </div>
+            <div class="cmb-row w90"></div>
+            <div class="cmb-row w40"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="case-card mint-card">
+      <div class="case-title">Платформа для клиники</div>
+      <div class="case-desc">[Разработка веб-платформы с записью к врачам, историей болезней и интеграцией с медицинскими системами.]</div>
+      <div class="case-img-wrap">
+        <div class="case-img-shadow"></div>
+        <div class="case-mockup-wrap">
+          <div class="case-mockup-bar"><div class="cm-dot r"></div><div class="cm-dot y"></div><div class="cm-dot g"></div></div>
+          <div class="case-mockup-body">
+            <div class="cmb-header"></div>
+            <div class="cmb-row w60"></div>
+            <div class="cmb-row w80"></div>
+            <div class="cmb-grid">
+              <div class="cmb-block"></div>
+              <div class="cmb-block"></div>
+              <div class="cmb-block"></div>
+              <div class="cmb-block"></div>
+            </div>
+            <div class="cmb-row w90"></div>
+            <div class="cmb-row w40"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="case-card sky-card">
+      <div class="case-title">CRM для логистической компании</div>
+      <div class="case-desc">[Разработка CRM-системы для управления заказами, маршрутами и водителями с мобильным приложением.]</div>
+      <div class="case-img-wrap">
+        <div class="case-img-shadow"></div>
+        <div class="case-mockup-wrap">
+          <div class="case-mockup-bar"><div class="cm-dot r"></div><div class="cm-dot y"></div><div class="cm-dot g"></div></div>
+          <div class="case-mockup-body">
+            <div class="cmb-header"></div>
+            <div class="cmb-row w90"></div>
+            <div class="cmb-row w60"></div>
+            <div class="cmb-grid">
+              <div class="cmb-block"></div>
+              <div class="cmb-block"></div>
+              <div class="cmb-block"></div>
+              <div class="cmb-block"></div>
+            </div>
+            <div class="cmb-row w80"></div>
+            <div class="cmb-row w40"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- КОМАНДА -->
+<section class="section alt" id="team">
+  <div class="centered">
+    <div class="sec-eyebrow"><div class="ew-dot"></div><div class="ew-text">Команда</div></div>
+    <h2 class="sec-title">Познакомьтесь с нашей командой</h2>
+    <p class="sec-desc">[Люди которые стоят за нашими проектами — опыт, экспертиза и страсть к своему делу.]</p>
+  </div>
+  <div class="team-grid">
+    <div class="team-card"><div class="team-photo blue-grad"><div class="team-photo-ph"><svg viewBox="0 0 24 24" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg></div></div><div class="team-info"><div class="team-name">[Имя Фамилия]</div><div class="team-role">CEO & Co-founder</div><div class="team-desc">[Краткое описание роли и опыта.]</div><div class="team-skills"><span class="team-skill">Leadership</span><span class="team-skill">Strategy</span></div><div class="team-socials"><a href="#" class="tsoc">in</a><a href="#" class="tsoc">tg</a></div></div></div>
+    <div class="team-card"><div class="team-photo purple-grad"><div class="team-photo-ph"><svg viewBox="0 0 24 24" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg></div></div><div class="team-info"><div class="team-name">[Имя Фамилия]</div><div class="team-role">CTO</div><div class="team-desc">[Краткое описание роли и опыта.]</div><div class="team-skills"><span class="team-skill">Vue.js</span><span class="team-skill">Node.js</span></div><div class="team-socials"><a href="#" class="tsoc">in</a><a href="#" class="tsoc">gh</a></div></div></div>
+    <div class="team-card"><div class="team-photo red-grad"><div class="team-photo-ph"><svg viewBox="0 0 24 24" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg></div></div><div class="team-info"><div class="team-name">[Имя Фамилия]</div><div class="team-role">Lead Designer</div><div class="team-desc">[Краткое описание роли и опыта.]</div><div class="team-skills"><span class="team-skill">Figma</span><span class="team-skill">UI/UX</span></div><div class="team-socials"><a href="#" class="tsoc">in</a><a href="#" class="tsoc">be</a></div></div></div>
+    <div class="team-card"><div class="team-photo green-grad"><div class="team-photo-ph"><svg viewBox="0 0 24 24" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg></div></div><div class="team-info"><div class="team-name">[Имя Фамилия]</div><div class="team-role">Head of Clinic</div><div class="team-desc">[Краткое описание роли и опыта.]</div><div class="team-skills"><span class="team-skill">Medicine</span><span class="team-skill">Management</span></div><div class="team-socials"><a href="#" class="tsoc">in</a><a href="#" class="tsoc">tg</a></div></div></div>
+  </div>
+</section>
+
+<!-- МИССИЯ -->
+<section class="section" id="mission">
+  <div class="mission-inner">
+    <div>
+      <div class="sec-eyebrow"><div class="ew-dot red"></div><div class="ew-text red">Миссия</div></div>
+      <h2 class="sec-title">Почему мы?</h2>
+      <p class="sec-desc">[Описание миссии — прибыль от IT-услуг направляется на поддержку медицинской клиники фонда.]</p>
+      <div class="why-grid">
+        <div class="why-card"><div class="wc-icon"><svg viewBox="0 0 24 24" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.22 4.22l2.12 2.12M17.66 17.66l2.12 2.12M2 12h3M19 12h3M4.22 19.78l2.12-2.12M17.66 6.34l2.12-2.12"/></svg></div><div class="wc-t">Экспертиза</div><div class="wc-d">[Опыт команды и качество подбираемых специалистов.]</div></div>
+        <div class="why-card"><div class="wc-icon red-icon"><svg viewBox="0 0 24 24" stroke-width="1.5"><path d="M12 21.593c-5.63-5.539-11-10.297-11-14.402 0-3.791 3.068-5.191 5.281-5.191 1.312 0 4.151.501 5.719 4.457 1.59-3.968 4.464-4.447 5.726-4.447 2.54 0 5.274 1.621 5.274 5.181 0 4.069-5.136 8.625-11 14.402z"/></svg></div><div class="wc-t">Социальная миссия</div><div class="wc-d">[Доходы компании направляются на благотворительность.]</div></div>
+        <div class="why-card"><div class="wc-icon"><svg viewBox="0 0 24 24" stroke-width="1.5"><polyline points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div><div class="wc-t">Скорость</div><div class="wc-d">[Быстрый подбор специалистов и запуск проектов.]</div></div>
+        <div class="why-card"><div class="wc-icon"><svg viewBox="0 0 24 24" stroke-width="1.5"><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><rect x="8" y="2" width="8" height="4" rx="1"/></svg></div><div class="wc-t">Партнёрство</div><div class="wc-d">[Долгосрочные отношения с клиентами, прозрачность.]</div></div>
+      </div>
+    </div>
+    <div class="mission-visual">
+      <div class="mv-accent"></div>
+      <div class="mv-badge">— Социальная миссия</div>
+      <div class="mv-big"><span>[N]%</span></div>
+      <div class="mv-sub">дохода направляется в клинику фонда</div>
+      <div class="mv-bar-bg"><div class="mv-bar" style="width:70%;"></div></div>
+      <div class="mv-barlbls"><span>Направлено в этом году</span><span>[сумма]</span></div>
+      <hr class="mv-div">
+      <div class="mv-fl">Наш фонд</div>
+      <div class="mv-fn">[Название фонда]</div>
+      <div class="mv-fd">[Краткое описание фонда]</div>
+    </div>
+  </div>
+</section>
+
+<!-- КЛИНИКА -->
+<div id="clinic">
+  <div class="clinic-banner">
+    <div class="clinic-glow"></div>
+    <div class="clinic-glow2"></div>
+    <div class="clinic-inner">
+      <div>
+        <div class="cb-pill"><div class="cb-dot"></div>Медицинский центр фонда</div>
+        <h2>[Название клиники]<br><span>— забота о людях</span></h2>
+        <p>[Краткое описание клиники — миссия, ценности и роль в экосистеме фонда и IT-компании.]</p>
+        <div class="clinic-stats-grid">
+          <div class="cs-card"><div class="cs-n">[N]+</div><div class="cs-l">Пациентов в год</div></div>
+          <div class="cs-card"><div class="cs-n">[N]+</div><div class="cs-l">Врачей и специалистов</div></div>
+          <div class="cs-card"><div class="cs-n">[N]</div><div class="cs-l">Лет работы</div></div>
+          <div class="cs-card"><div class="cs-n">[N]</div><div class="cs-l">Направлений</div></div>
+        </div>
+        <a href="#contact" class="btn-red">Поддержать миссию</a>
+      </div>
+      <div class="clinic-img-ph">
+        <svg viewBox="0 0 24 24" stroke-width="1"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        <span>Фото клиники / здания</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- КОНТАКТЫ -->
+<section class="section" id="contact">
+  <div class="centered">
+    <div class="sec-eyebrow"><div class="ew-dot"></div><div class="ew-text">Контакты</div></div>
+    <h2 class="sec-title">Начнём работу?</h2>
+    <p class="sec-desc">[Напишите нам — ответим в течение рабочего дня и обсудим детали проекта.]</p>
+  </div>
+  <div class="contact-inner">
+    <div class="contact-form">
+      <div class="cf-title">Оставить заявку</div>
+      <div class="f-row">
+        <div class="f-group" style="margin-bottom:0"><label class="f-label">Имя</label><input class="f-input" placeholder="Ваше имя" disabled></div>
+        <div class="f-group" style="margin-bottom:0"><label class="f-label">Компания</label><input class="f-input" placeholder="Название компании" disabled></div>
+      </div>
+      <div class="f-group"><label class="f-label">Email</label><input type="email" class="f-input" placeholder="email@company.com" disabled></div>
+      <div class="f-group"><label class="f-label">Услуга</label><select class="f-select" disabled><option>Аутстаффинг</option><option>Аутсорсинг</option><option>Консультация</option><option>Другое</option></select></div>
+      <div class="f-group"><label class="f-label">Сообщение</label><textarea class="f-input" placeholder="Расскажите о вашем проекте..." disabled></textarea></div>
+      <button class="btn-submit">Отправить заявку</button>
+    </div>
+    <div class="contact-info">
+      <h3>Свяжитесь<br>с нами</h3>
+      <p>[Краткое описание — ответим в течение рабочего дня и обсудим детали.]</p>
+      <div class="ci-items">
+        <div class="ci-item"><div class="ci-icon"><svg viewBox="0 0 24 24" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div><div><div class="ci-l">Email</div><div class="ci-v">[email@company.com]</div></div></div>
+        <div class="ci-item"><div class="ci-icon"><svg viewBox="0 0 24 24" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.88a16 16 0 0 0 6 6l.95-.95a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><div><div class="ci-l">Телефон</div><div class="ci-v">[+X (XXX) XXX-XX-XX]</div></div></div>
+        <div class="ci-item"><div class="ci-icon"><svg viewBox="0 0 24 24" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><div class="ci-l">Адрес</div><div class="ci-v">[Город, улица, офис]</div></div></div>
+      </div>
+      <div class="socials">
+        <a href="#" class="social">in</a><a href="#" class="social">tg</a>
+        <a href="#" class="social">tw</a><a href="#" class="social">gh</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="ft-top">
+    <div>
+      <div style="display:flex; align-items:center; gap:10px; margin-bottom:4px;">
+        <div class="logo-box">IT</div>
+        <div><div class="ft-logo-name">[Название]</div><div class="ft-logo-tag">IT Staffing Company</div></div>
+      </div>
+      <div class="ft-tagline">[Слоган — одно предложение о миссии компании и связи с клиникой.]</div>
+    </div>
+    <div class="ft-col"><h5>Компания</h5><ul><li><a href="#about">О нас</a></li><li><a href="#mission">Миссия</a></li><li><a href="#team">Команда</a></li><li><a href="#clinic">Клиника</a></li></ul></div>
+    <div class="ft-col"><h5>Услуги</h5><ul><li><a href="#services">Аутстаффинг</a></li><li><a href="#services">Аутсорсинг</a></li><li><a href="#tech">Технологии</a></li><li><a href="#cases">Кейсы</a></li></ul></div>
+    <div class="ft-col"><h5>Контакты</h5><ul><li><a href="#contact">Написать нам</a></li><li><a href="#">[email]</a></li><li><a href="#">[телефон]</a></li><li><a href="#">[адрес]</a></li></ul></div>
+  </div>
+  <div class="ft-bottom">
+    <div class="ft-copy">© 2025 [Название компании]. Все права защищены.</div>
+    <div class="ft-mission"><span class="ft-heart">—</span>Часть дохода направляется в [Название клиники]</div>
+  </div>
+</footer>
+
+<script>
+const burger = document.getElementById('burger');
+const mobileNav = document.getElementById('mobileNav');
+burger.addEventListener('click', () => mobileNav.classList.toggle('open'));
+mobileNav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileNav.classList.remove('open')));
+</script>
+</body>
+</html>
